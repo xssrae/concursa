@@ -1,0 +1,5 @@
+# Coleta diária às 11h (ajuste se o servidor não estiver no fuso de Brasília).
+0 11 * * * cd /opt/editais-ti/backend && .venv/bin/python -m rastreador run >> data/coleta.log 2>&1
+
+# Com Docker Compose:
+# 0 11 * * * cd /opt/editais-ti/backend && docker compose run --rm coleta >> coleta.log 2>&1

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Amostra sintética no formato do INLABS. Órgão e dados fictícios. -->
+<xml>
+  <article id="1001" name="EDITAL 1" idOficio="1" pubName="DO3" artType="Edital" pubDate="08/12/2026" artCategory="Ministério da Educação/Universidade Federal de Exemplo/Pró-Reitoria de Gestão de Pessoas" numberPage="42" pdfPage="http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&amp;jornal=530&amp;pagina=42" idMateria="900001">
+    <body>
+      <Identifica><![CDATA[EDITAL Nº 1, DE 7 DE DEZEMBRO DE 2026]]></Identifica>
+      <Data><![CDATA[]]></Data>
+      <Ementa><![CDATA[]]></Ementa>
+      <Titulo><![CDATA[]]></Titulo>
+      <SubTitulo><![CDATA[]]></SubTitulo>
+      <Texto><![CDATA[<p>A Universidade Federal de Exemplo torna pública a abertura de inscrições para concurso público destinado ao provimento de 5 (cinco) vagas.</p>
+<table><tr><td>Analista de Tecnologia da Informação</td><td>3</td></tr><tr><td>Assistente em Administração</td><td>2</td></tr></table>
+<p>A remuneração inicial será de R$ 4.556,92 a R$ 12.500,00. A taxa de inscrição é de R$ 150,00.</p>
+<p>A isenção da taxa de inscrição pode ser solicitada de 10/12/2026 a 12/12/2026.</p>
+<p>As inscrições serão realizadas no período de 14 de dezembro de 2026 a 12 de janeiro de 2027.</p>]]></Texto>
+    </body>
+    <Midias/>
+  </article>
+</xml>

@@ -1,0 +1,32 @@
+# Comparação sem acento e sem diferença de maiúsculas, sempre por palavra inteira.
+# Plural e feminino simples são aceitos ("programadora", "desenvolvedores").
+
+# Valem em qualquer parte do edital.
+palavras:
+  - tecnologia da informação
+  - TI
+  - desenvolvedor
+  - analista de sistemas
+  - analista de dados
+  - cientista de dados
+  - DBA
+  - segurança da informação
+  - suporte técnico
+  - engenheiro de software
+  - programador
+
+# Ambíguas: só valem no título, no nome do cargo ou em frases que falam de cargo ou área.
+somente_em_cargo:
+  - redes
+  - infraestrutura
+
+# Expressões apagadas do texto antes da comparação (evitam falsos positivos).
+excluir:
+  - redes de ensino
+  - rede de ensino
+  - redes sociais
+  - redes de atenção
+  - redes de saúde
+  - Ministério da Infraestrutura
+  - infraestrutura de transportes
+  - área de infraestrutura rodoviária

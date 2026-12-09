@@ -1,0 +1,14 @@
+[Unit]
+Description=API do rastreador de editais de TI
+After=network-online.target
+
+[Service]
+User=rastreador
+WorkingDirectory=/opt/editais-ti/backend
+EnvironmentFile=/opt/editais-ti/backend/.env
+# Escuta só localmente; o HTTPS fica no proxy (Caddy, nginx ou túnel).
+ExecStart=/opt/editais-ti/backend/.venv/bin/python -m rastreador serve --host 127.0.0.1 --port 8000
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,24 @@
+# Segredos
+.env
+segredos/
+*.p8
+*.p12
+*.mobileprovision
+ios/fastlane/api_key.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+backend/data/
+backend/build/
+
+# iOS: o projeto é gerado pelo XcodeGen
+ios/*.xcodeproj/
+ios/build/
+ios/DerivedData/
+ios/*.xcresult
+ios/fastlane/report.xml
+.DS_Store

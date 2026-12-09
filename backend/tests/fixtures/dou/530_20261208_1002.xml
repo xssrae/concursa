@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Amostra sintética: resultado de concurso, deve ser descartado. -->
+<xml>
+  <article id="1002" pubName="DO3" pubDate="08/12/2026" artCategory="Ministério da Educação/Universidade Federal de Exemplo" pdfPage="http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&amp;jornal=530&amp;pagina=42" idMateria="900002">
+    <body>
+      <Identifica><![CDATA[EDITAL Nº 30/2026]]></Identifica>
+      <Texto><![CDATA[<p>Resultado final do concurso público para o cargo de Analista de Tecnologia da Informação. Foram preenchidas as vagas previstas; inscrições encerradas.</p>]]></Texto>
+    </body>
+  </article>
+</xml>

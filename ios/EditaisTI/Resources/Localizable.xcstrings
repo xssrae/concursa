@@ -1,0 +1,178 @@
+{
+  "sourceLanguage": "pt-BR",
+  "strings": {
+    "%lld de %lld fontes ok": {},
+    "%lld editais novos": {
+      "localizations": {
+        "pt-BR": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld edital novo"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld editais novos"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld prazos nesta semana": {
+      "localizations": {
+        "pt-BR": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld prazo nesta semana"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld prazos nesta semana"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld vagas": {
+      "localizations": {
+        "pt-BR": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vaga"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vagas"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "A conexão precisa ser HTTPS. O token fica guardado no Keychain deste iPad.": {},
+    "A partir de": {},
+    "Aberto": {},
+    "Abrir edital oficial": {},
+    "Ajuste os filtros ou atualize a lista.": {},
+    "Ajustes": {},
+    "Atualizar": {},
+    "Até": {},
+    "Buscar": {},
+    "Cancelar": {},
+    "Cargos": {},
+    "Carregando editais…": {},
+    "Cole o token do servidor": {},
+    "Coleta": {},
+    "Coleta atrasada": {},
+    "Coleta com falha": {},
+    "Coleta em dia": {},
+    "Coleta sem informação": {},
+    "Coletado em": {},
+    "Comece pelo que acabou de sair.": {},
+    "Como quer ser chamado(a)": {},
+    "Concluir": {},
+    "Conexão e token funcionando.": {},
+    "Configurações": {},
+    "Confira sempre os dados no edital oficial.": {},
+    "Data": {},
+    "Detalhe": {},
+    "Dias passados: %lld de %lld": {},
+    "Editais TI": {},
+    "Edital não encontrado no servidor.": {},
+    "Encerrado": {},
+    "Endereço do servidor": {},
+    "Favoritar": {},
+    "Favorito": {},
+    "Favoritos": {},
+    "Fechar": {},
+    "Filtros": {},
+    "Fim": {},
+    "Fim das inscrições": {},
+    "Fonte": {},
+    "Informe o endereço do servidor e o token em Configurações.": {},
+    "Informe o servidor que coleta os editais. Isso é feito uma vez só.": {},
+    "Inscrições": {},
+    "Inscrições até %@": {},
+    "Início": {},
+    "Início das inscrições": {},
+    "Limpar": {},
+    "Limpar busca": {},
+    "Limpar filtros": {},
+    "Marcar como lido": {},
+    "Marcar como não lido": {},
+    "Mostrando a última lista salva neste iPad.": {},
+    "Nada termina até domingo.": {},
+    "Nenhum edital": {},
+    "Nenhum edital novo": {},
+    "Nenhum prazo nesta semana": {},
+    "Nenhuma coleta ainda": {},
+    "Novo": {},
+    "Novos": {},
+    "Não foi possível acessar o Keychain (código %lld).": {},
+    "Não informado": {},
+    "Não lidos": {},
+    "Número": {},
+    "O endereço do servidor precisa começar com https://.": {},
+    "O primeiro termina em %@.": {},
+    "O servidor não está disponível.": {},
+    "O servidor respondeu em um formato inesperado.": {},
+    "Olá!": {},
+    "Olá, %@": {},
+    "Origem": {},
+    "Período": {},
+    "Prazo desconhecido": {},
+    "Prazo não informado": {},
+    "Prazos": {},
+    "Prazos que terminam em %@": {},
+    "Publicado em": {},
+    "Publicação": {},
+    "Qualquer status": {},
+    "Remover dos favoritos": {},
+    "Salvar": {},
+    "Salário": {},
+    "Selecione um edital": {},
+    "Sem conexão com a internet.": {},
+    "Seu nome": {},
+    "Status": {},
+    "Tentar de novo": {},
+    "Termina amanhã": {},
+    "Termina em %lld dias": {},
+    "Termina hoje": {},
+    "Terminam em %@": {},
+    "Terminam nesta semana": {},
+    "Testar conexão": {},
+    "Todos": {},
+    "Todos os editais": {},
+    "Token de acesso": {},
+    "Token de acesso inválido.": {},
+    "Vagas": {},
+    "Vagas não informadas": {},
+    "Vamos conectar seu iPad": {},
+    "Ver edital completo": {},
+    "Ver não lidos": {},
+    "Ver o primeiro": {},
+    "Você já viu o que saiu na última coleta.": {},
+    "Órgão": {},
+    "Órgão, cargo ou número": {}
+  },
+  "version": "1.0"
+}

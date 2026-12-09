@@ -1,0 +1,11 @@
+[Unit]
+Description=Coleta diária de editais de TI
+
+[Timer]
+# O INLABS publica a edição do dia a partir das 10h de Brasília.
+OnCalendar=*-*-* 11:00:00 America/Sao_Paulo
+RandomizedDelaySec=15m
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,11 @@
+[Unit]
+Description=Coleta de editais de TI
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=rastreador
+WorkingDirectory=/opt/editais-ti/backend
+EnvironmentFile=/opt/editais-ti/backend/.env
+ExecStart=/opt/editais-ti/backend/.venv/bin/python -m rastreador run

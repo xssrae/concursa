@@ -1,0 +1,46 @@
+# Fontes de coleta. Para incluir um órgão com listagem em HTML estático, copie um bloco
+# "lista_html" e ajuste os seletores CSS: não é preciso alterar código.
+# Antes de incluir uma fonte, leia o robots.txt e os termos de uso do site.
+
+# Nomes canônicos. Se a categoria do ato no DOU contiver um destes nomes, ele é usado,
+# o que permite deduplicar o mesmo edital vindo de fontes diferentes.
+orgaos:
+  - Câmara dos Deputados
+  - Tribunal de Justiça do Distrito Federal e dos Territórios
+  - Tribunal Regional Eleitoral do Distrito Federal
+  - Senado Federal
+
+fontes:
+  # Diário Oficial da União, seção 3. Requer INLABS_EMAIL e INLABS_SENHA.
+  - nome: dou
+    tipo: dou_inlabs
+    ativa: true
+    secoes: [DO3]
+    dias: 5                      # relê os últimos dias; a deduplicação evita repetidos
+    termos: [concurso público]   # acrescente "processo seletivo" para incluir temporários
+
+  # Câmara dos Deputados. O filtro de TI vale sobre o texto do link; os documentos não
+  # são baixados. A abertura completa também chega pelo DOU.
+  - nome: camara
+    tipo: lista_html
+    ativa: true
+    orgao: Câmara dos Deputados
+    url: https://www2.camara.leg.br/transparencia/recursos-humanos/concursos/editais
+    seletores:
+      item: "#content-core li a"
+    numero: 'Edital\s+CD(?:/(?P<serie>\w+))?\s+(?P<numero>\d+/\d{4})'
+    ignorar_titulos: 'resultado|convoca|locais|retifica|inclusao|gabarito|homologa|prorroga|sorteio|reabert|relacao|comunicado|suspens|anula|adia'
+    max_idade_anos: 1
+
+  # TJDFT. DESLIGADA: as páginas não citam os cargos, então o filtro de TI nunca casaria.
+  # Os editais do TJDFT saem no DOU. Para ser avisado de cada página de concurso novo
+  # (sem filtro de TI), mude "ativa" para true.
+  - nome: tjdft
+    tipo: lista_html
+    ativa: false
+    filtrar_ti: false
+    orgao: Tribunal de Justiça do Distrito Federal e dos Territórios
+    url: https://www.tjdft.jus.br/informacoes/concursos/analista-e-tecnico-judiciario
+    seletores:
+      item: "#content-core li a"
+    url_incluir: '/concurso-\d{4}$'
