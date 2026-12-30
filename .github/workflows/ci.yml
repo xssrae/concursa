@@ -28,12 +28,18 @@ jobs:
 
   ios:
     runs-on: macos-15
+    strategy:
+      fail-fast: false
+      matrix:
+        dispositivo: [iPad, iPhone]
     steps:
       - uses: actions/checkout@v4
       - run: brew install xcodegen
       - run: bash ios/scripts/testar.sh
+        env:
+          DISPOSITIVO: ${{ matrix.dispositivo }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: testes-ios
-          path: ios/build/Testes.xcresult
+          name: testes-ios-${{ matrix.dispositivo }}
+          path: ios/build/Testes-${{ matrix.dispositivo }}.xcresult

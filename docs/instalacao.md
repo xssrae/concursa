@@ -1,5 +1,7 @@
 # Instalação no servidor
 
+> Vale para o `backend/` da versão anterior. O app atual não usa servidor.
+
 O app só fala **HTTPS** com certificado válido. Escolha um caminho para o TLS.
 
 ## Opção A: VPS com Docker e Caddy
@@ -45,7 +47,7 @@ journalctl -u rastreador-coleta.service
 
 A API escuta só em `127.0.0.1:8000`. Para o HTTPS em casa, sem abrir portas no roteador:
 
-- **Tailscale** (acesso só pelos seus aparelhos): instale no servidor e no iPad e rode
+- **Tailscale** (acesso só pelos seus aparelhos): instale no servidor e no iPhone ou iPad e rode
   `sudo tailscale serve --bg 8000`. Use no app o endereço `https://...ts.net` mostrado.
 - **Cloudflare Tunnel** (endereço público no seu domínio): crie um túnel apontando para
   `http://localhost:8000`.
@@ -53,7 +55,7 @@ A API escuta só em `127.0.0.1:8000`. Para o HTTPS em casa, sem abrir portas no 
 ## Depois de instalar
 
 1. `https://seu-endereco/api/health` deve responder `{"status": "ok", ...}`.
-2. No iPad, informe o endereço e o token e toque em "Testar conexão".
+2. No app, informe o endereço e o token e toque em "Testar conexão".
 3. Faça cópia periódica do banco (`data/editais.db`, ou o volume `dados`): ele guarda seus
    favoritos e o que já foi lido.
 
