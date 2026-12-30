@@ -25,15 +25,15 @@ AUTENTICACAO=(
 )
 
 xcodegen generate
-rm -rf build/EditaisTI.xcarchive build/exportacao
+rm -rf build/Concursa.xcarchive build/exportacao
 mkdir -p build
 
 xcodebuild archive \
-  -project EditaisTI.xcodeproj \
-  -scheme EditaisTI \
+  -project Concursa.xcodeproj \
+  -scheme Concursa \
   -configuration Release \
   -destination 'generic/platform=iOS' \
-  -archivePath build/EditaisTI.xcarchive \
+  -archivePath build/Concursa.xcarchive \
   DEVELOPMENT_TEAM="$TEAM_ID" \
   CURRENT_PROJECT_VERSION="$NUMERO_DO_BUILD" \
   "${AUTENTICACAO[@]}"
@@ -52,7 +52,7 @@ cat > build/ExportOptions.plist <<PLIST
 PLIST
 
 xcodebuild -exportArchive \
-  -archivePath build/EditaisTI.xcarchive \
+  -archivePath build/Concursa.xcarchive \
   -exportOptionsPlist build/ExportOptions.plist \
   -exportPath build/exportacao \
   "${AUTENTICACAO[@]}"

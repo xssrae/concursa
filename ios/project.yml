@@ -1,5 +1,5 @@
 # Gere o projeto com:  xcodegen generate
-name: EditaisTI
+name: Concursa
 
 options:
   bundleIdPrefix: br.com.raquelfontes
@@ -11,7 +11,7 @@ options:
 settings:
   base:
     # ---------- preencha aqui ----------
-    APP_DISPLAY_NAME: "Editais TI"
+    APP_DISPLAY_NAME: "Concursa"
     APP_BUNDLE_ID: br.com.raquelfontes.editaisti
     DEVELOPMENT_TEAM: ""        # Team ID da sua conta Apple Developer (10 caracteres)
     # -----------------------------------
@@ -21,13 +21,13 @@ settings:
     CURRENT_PROJECT_VERSION: "1"
 
 targets:
-  EditaisTI:
+  Concursa:
     type: application
     platform: iOS
     sources:
-      - EditaisTI
+      - Concursa
     info:
-      path: EditaisTI/Info.plist
+      path: Concursa/Info.plist
       properties:
         CFBundleDisplayName: $(APP_DISPLAY_NAME)
         CFBundleShortVersionString: $(MARKETING_VERSION)
@@ -36,61 +36,61 @@ targets:
         UILaunchScreen: {}
         UIApplicationSceneManifest:
           UIApplicationSupportsMultipleScenes: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
         UISupportedInterfaceOrientations~ipad:
           - UIInterfaceOrientationPortrait
           - UIInterfaceOrientationPortraitUpsideDown
           - UIInterfaceOrientationLandscapeLeft
           - UIInterfaceOrientationLandscapeRight
         # Sem NSAppTransportSecurity: o ATS fica ativo, sem exceções.
-    entitlements:
-      path: EditaisTI/EditaisTI.entitlements
-      properties:
-        aps-environment: development   # a assinatura de distribuição troca para production
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID)
-        TARGETED_DEVICE_FAMILY: "2"    # somente iPad
+        TARGETED_DEVICE_FAMILY: "1,2"  # iPhone e iPad
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         SWIFT_EMIT_LOC_STRINGS: YES
 
-  EditaisTITests:
+  ConcursaTests:
     type: bundle.unit-test
     platform: iOS
     sources:
-      - EditaisTITests
+      - ConcursaTests
     dependencies:
-      - target: EditaisTI
+      - target: Concursa
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID).tests
-        TARGETED_DEVICE_FAMILY: "2"
+        TARGETED_DEVICE_FAMILY: "1,2"
         GENERATE_INFOPLIST_FILE: YES
 
-  EditaisTIUITests:
+  ConcursaUITests:
     type: bundle.ui-testing
     platform: iOS
     sources:
-      - EditaisTIUITests
+      - ConcursaUITests
     dependencies:
-      - target: EditaisTI
+      - target: Concursa
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID).uitests
-        TARGETED_DEVICE_FAMILY: "2"
+        TARGETED_DEVICE_FAMILY: "1,2"
         GENERATE_INFOPLIST_FILE: YES
 
 schemes:
-  EditaisTI:
+  Concursa:
     build:
       targets:
-        EditaisTI: all
+        Concursa: all
     run:
       config: Debug
     test:
       config: Debug
       targets:
-        - EditaisTITests
-        - EditaisTIUITests
+        - ConcursaTests
+        - ConcursaUITests
     archive:
       config: Release

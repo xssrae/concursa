@@ -1,5 +1,7 @@
 # Contrato da API
 
+> Vale para o `backend/` da versão anterior. O app atual não usa servidor.
+
 Referência única para o backend e o app. Versão 1.
 
 ## Convenções

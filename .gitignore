@@ -22,3 +22,7 @@ ios/DerivedData/
 ios/*.xcresult
 ios/fastlane/report.xml
 .DS_Store
+
+# Gerados pelo XcodeGen a partir do project.yml
+ios/Concursa/Info.plist
+ios/Concursa/*.entitlements
